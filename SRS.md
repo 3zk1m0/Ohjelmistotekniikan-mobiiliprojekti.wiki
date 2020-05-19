@@ -1,56 +1,72 @@
-# INTRODUCTION
+# OVERALL DESCRIPTION
 
-## Problem Definition
+## Introduction and Purpose
 
-Student's who move to they're first own apartment, might have little to none cooking skills. Also lack of equpment and budget will make thet're home menu even smaller. 
+This document defines the requirements of the mobile recipe application. The application includes interface for studedents to search easy to make food recipes. 
 
-## Purpose
 
-The purpose of this document is to present a description for recipe app. 
-It will explain the purpose and features of the software, the
-interfaces of the software, what the software will do and the constraints under which
-it must operate. This document is intended for users of the software and also
-potential developers.
+## Project Scope
 
-## Scope
+The Application needs to be able to operate on most of currently used mobile phones. Target operating system for the application are Android and iOS. Recipe data on application has to have way to be updated with new version of application or external server.
 
-The app will be build for android initially and later for ios. The app is aimed to be used by students, but everyone who so desires can use the app. The app will help its users to:
-    * Find new easy to cook recipes
-    * Follow they're favorite creators
+## Software Features
 
-## Overview
-
-## Users
-
-Application will initially consist of two types of users, editor and viewer. 
-* Editor can create new recipes.
-* Viewer can search recipes and follow editors.
-
-Later in to development recipe creation might be made available to everyone.
-
-### User Stories
-
-* As the user, i can scroll trough my feed so that i can read the newest recipes.
-* As the user, i can search for recipes so that i can find specific kind recipes.
-* As the user, i can create new recipe so that i can share it with my followers.
-* As the user, i can edit my profile so that i will contain information i want.
-* As the user, i can log in so that i can use my Google account
-
-# SPESIFIC REQUIREMENTS
-
-## Interface Requirements
-
-There will be only interfaces in the system. The only interface is between the app and Firebase backend.
-
-<!-- ## Functional Requirements -->
+With the recipe application users can search for different recipes with tags. In the application user can also bookmark recipes that they want to look later. 
 
 
 
-## Non-Functional Requirements
+## User Classes
 
-**Performance Requirements**
-The app should be usable with most of the phones currently in market.
+| User class | Characteristics
+|--|--|
+| User | Basic usage of the application
+| Editor | Creates and manages recipes in application
 
-**Design Constraints**
-The app should follow Googles Material Desing guidelines.
 
+## User documentation
+
+The application has to have pages for frequently asked questions (FAQ) and basic help documentation.
+
+# SYSTEM FEATURES
+
+## Recipe view
+
+Recipe view enables user to read the recipe offline. User can also bookmark recipe for later use.
+
+### Functional requirements
+
+ - Recipes image is shown at the top of the screen
+ - Recipes title is show on the screen.
+ - Recipe it self is show.
+
+## Preferences
+
+Preferences allow user choose prefered tags. Chosen tags are show in feed and recipes without suitable tags are not shown. Preferences also allows user to choose if he or she want's to use darker theme (Dark mode).
+
+### Functional requirements
+
+ - Chosen tags filter recipe feed results.
+ - Dark mode can be used.
+
+## Recipe search
+
+Search enables user to look for specific recipes.
+
+### Functional requirements
+
+ - Search with keywords.
+ - Search with tags.
+
+# Requirements
+
+## Visual Requirements
+
+Applications visual desing must follow Material Design Guidelines.
+
+## Performance Requirements
+
+User must be capable to use application with currently mostly used smartphones
+
+##  Operational Requirements
+
+All recipes must be usable also in offline situations.
