@@ -13,3 +13,13 @@ Data in the app will be initially simple. Data will mostly consist of recipes. O
 Image below represents App main data format. Store contains mostly user specific information. This allows for example storing preferences. Redux Persist also allows not to save all of the store, if is needed to add values that doesn't need storing between sessions. Main data of the app is "Recipes". Initially recipes are presented with markdown formatting, excluding title and tags. Tags are used for filtering and title also for string search.
 
 [[images/Data_Layer.png]]
+
+## Navigation model
+
+Navigation in the app consist of three parts. **Initial screen**, which is opened on initial launch of the application. Screen contains first time info and guides trough setup process. User will choose his or hers preferences. Given preferences will affect recipe listings. Preferences can be altered later on, more information in Static screens.
+
+**Main screens** consist of views, where user mostly operates. When user open the application after initial setup, he or she will be taken to Main screen. Main screen contains recently viewed recipes and new recipes. Bookmarked recipes can be accessed trough bottom bar. Drawer can also be opened in main screen, where user can search recipes with different tags. 
+
+**Static screens** mostly consists of different information. About and Help screens contain information regarding it's subject. Preferences screen contains all settings for the application. It is very similar to initial screen mentioned earlier. All static screens can be accessed trough  menu icon in top right corner.
+
+[[images/Nav_Layer.png]]
